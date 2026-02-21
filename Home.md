@@ -5,3 +5,4 @@ Welcome to the Black-Jack wiki!
 
 [brainstorming requirements](https://docs.google.com/document/d/1FJix3CcIBqCjHO-NzsAmmYpk-SB0j4tdwsrnj7UfM0s/edit?tab=t.0)
 
+[google doc SRS](https://docs.google.com/document/d/1gfDFKuVR3LMw8FzYPtC1qC5mZeQtyWlRiPiYfJTy7Jw/edit?tab=t.0)
