@@ -1,6 +1,5 @@
 Welcome to the Black-Jack wiki!
-
-[brainstorming requirements google doc](https://docs.google.com/document/d/1FJix3CcIBqCjHO-NzsAmmYpk-SB0j4tdwsrnj7UfM0s/edit?tab=t.0)
+<a href="https://docs.google.com/document/d/1FJix3CcIBqCjHO-NzsAmmYpk-SB0j4tdwsrnj7UfM0s/edit?tab=t.0" target="_blank">brainstorming requirements google doc</a>
 
 [google slides](https://docs.google.com/presentation/d/1fonfMDf7cRL_WL7QINwKqIbrxeXYAkN_nSVlV9v0aPM/edit?slide=id.p#slide=id.p)
 
